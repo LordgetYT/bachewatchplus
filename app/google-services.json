@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813914339713",
+    "project_id": "bachewatch-81b64",
+    "storage_bucket": "bachewatch-81b64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813914339713:android:18a43aa412c04294899080",
+        "android_client_info": {
+          "package_name": "com.pecheverriam.bachewatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlqfLGNE_15rpuelyW62oUtO9o7IKotIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
